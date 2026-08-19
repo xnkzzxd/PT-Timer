@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#ffffff">
+  <title>Custom Multi-Timer</title>
+  
+  <style>
+    /* Reset margin dan padding bawaan browser */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Mengatur body dan html agar memenuhi layar dan menghilangkan scroll bawaan */
+    body, html {
+      width: 100%;
+      height: 100%;
+      overflow: hidden; /* Mencegah munculnya scrollbar ganda */
+      background-color: #f9fafb; /* Warna latar belakang netral saat loading */
+    }
+
+    /* Mengatur iframe agar 100% responsif mengikuti ukuran layar perangkat (seperti HP Infinix) */
+    iframe {
+      width: 100vw;
+      height: 100vh;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- Atribut allow ditambahkan untuk memastikan fungsionalitas seperti getar atau suara bisa berjalan (jika diizinkan browser) -->
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbxGhTW_pRSTyIuVLFfRdF_21-LT2q8iZn6K1G69T3mS756XOFiUsqRN9QNBuR5X5nvPpA/exec" 
+    title="Custom Multi-Timer"
+    allow="autoplay; fullscreen; clipboard-read; clipboard-write">
+  </iframe>
+</body>
+</html>
